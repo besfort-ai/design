@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design system</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="design.css">
+  <style>
+    .swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 14px; }
+    .swatches div { border: 1px solid var(--color-line); border-radius: 12px; overflow: hidden; background: #fff; font-size: 15px; }
+    .swatches i { display: block; height: 72px; border-bottom: 1px solid var(--color-line); }
+    .swatches b, .swatches code { display: block; padding: 8px 12px 0; }
+    .swatches code { padding: 0 12px 10px; font-family: var(--font-mono); font-size: 14px; color: var(--color-mute); }
+  </style>
+</head>
+<body>
+  <header class="site"><div class="wrap bar"><strong style="margin-right:auto">Design system</strong>
+    <nav aria-label="Main"><a href="#colours">Colours</a><a href="#type">Type</a><a href="#components">Components</a></nav></div></header>
+  <main>
+    <section class="band" id="colours"><div class="wrap"><h2>Colours</h2><div class="swatches">
+      <div><i style="background:var(--color-ink)"></i><b>ink</b><code>#0a0a0a</code></div>
+      <div><i style="background:var(--color-paper)"></i><b>paper</b><code>#f2f2ee</code></div>
+      <div><i style="background:var(--color-line)"></i><b>line</b><code>#dcdcd4</code></div>
+      <div><i style="background:var(--color-mute)"></i><b>mute</b><code>#4a4a45</code></div>
+      <div><i style="background:var(--color-lime)"></i><b>lime</b><code>#c6f432</code></div>
+      <div><i style="background:var(--color-lime-line)"></i><b>lime-line</b><code>#5f7a00</code></div>
+      <div><i style="background:var(--color-amber)"></i><b>amber</b><code>#f5a524</code></div>
+      <div><i style="background:var(--color-red)"></i><b>red</b><code>#c4281c</code></div>
+    </div></div></section>
+    <section class="band paper" id="type"><div class="wrap"><h1>Heading 1, Sora</h1><h2>Heading 2</h2><h3>Heading 3</h3>
+      <p class="lede">Lead text for the first paragraph on a page.</p>
+      <p>Body text in Inter, or the system font. <a href="#type">A link</a> has a lime underline.</p>
+      <p class="meta">Small text for dates and notes.</p></div></section>
+    <section class="band" id="components"><div class="wrap"><h2>Components</h2>
+      <span class="status">Status</span>
+      <div class="btns"><a class="btn" href="#components">Button</a><a class="btn ghost" href="#components">Second button</a></div></div></section>
+    <section class="band paper"><div class="wrap"><ol class="steps"><li><h3>First step</h3><p>One sentence.</p></li><li><h3>Second step</h3><p>One sentence.</p></li><li><h3>Third step</h3><p>One sentence.</p></li></ol></div></section>
+  </main>
+</body>
+</html>
