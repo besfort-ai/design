@@ -1,6 +1,8 @@
 # Design
 
-Besfort design system. Colours, type and components in plain CSS. Light theme only.
+**The look of Besfort, in two CSS files.** No build step and no script. Light theme only.
+
+![Eight colors with their names and values, headings in Sora, a status label and two buttons](preview.png)
 
 ## Use
 
@@ -13,8 +15,8 @@ Copy `tokens.css`, `design.css` and `fonts/` into your project:
 
 With Tailwind v4, take only `tokens.css` and change `:root` to `@theme`.
 
-Open `index.html` in a browser to see everything.
+Open `index.html` in a browser to see every color, heading and component.
 
-## Licence
+## License
 
 MIT, see [LICENSE](LICENSE). The Sora font is under the SIL Open Font License, see [fonts/OFL.txt](fonts/OFL.txt). The Besfort name and logo are not included, see [TRADEMARKS.md](TRADEMARKS.md).
