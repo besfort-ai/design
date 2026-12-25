@@ -1,6 +1,6 @@
 # Trademarks
 
-The code licence (MIT) does not grant rights to the name "Besfort"
+The code license (MIT) does not grant rights to the name "Besfort"
 or the Besfort logo.
 
 You may say that your software works with or is based on the Besfort design system.
