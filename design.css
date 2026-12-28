@@ -1,26 +1,23 @@
 /* Base styles and components. Load tokens.css first. */
-@font-face {
-  font-family: Sora;
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url("fonts/sora-latin-700-normal.woff2") format("woff2");
-}
+@font-face { font-family: "Inter"; font-weight: 400 700; font-display: swap; src: url("fonts/inter-latin.woff2") format("woff2"); }
+@font-face { font-family: "Inter Display"; font-weight: 600; font-display: swap; src: url("fonts/inter-display-latin-600.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 400; font-display: swap; src: url("fonts/jetbrains-mono-latin.woff2") format("woff2"); }
 
 /* Base */
 :root { color-scheme: light; }
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-padding-top: 16px; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: #fff; color: var(--color-ink); font: 17px/1.6 var(--font-sans); overflow-x: clip; }
-h1, h2, h3 { font-family: var(--font-display); font-weight: 700; line-height: 1.08; margin: 0 0 .5em; letter-spacing: -.01em; }
-h1 { font-size: clamp(34px, 5.2vw, 58px); line-height: 1.04; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.1; margin: 0 0 .5em; letter-spacing: -.03em; text-wrap: balance; }
+h1 { font-size: clamp(34px, 5.2vw, 58px); line-height: 1.02; letter-spacing: -.04em; }
 h2 { font-size: clamp(26px, 3.2vw, 38px); }
-h3 { font-size: 20px; }
+h3 { font-size: 20px; line-height: 1.25; letter-spacing: -.015em; }
 p, li { max-width: 68ch; }
-p { margin: 0 0 1em; }
-a { color: var(--color-ink); text-decoration-color: var(--color-lime-line); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+p { margin: 0 0 1em; text-wrap: pretty; }
+dt { text-wrap: balance; }
+a { color: var(--color-ink); text-decoration-color: var(--color-lime-line); text-decoration-thickness: 1px; text-underline-offset: 4px; }
 a:hover { text-decoration-color: var(--color-ink); }
-:focus-visible { outline: 3px solid var(--color-lime-line); outline-offset: 3px; border-radius: 4px; }
+:focus-visible { outline: 2px solid var(--color-lime-line); outline-offset: 3px; border-radius: 4px; }
 
 /* Layout */
 .wrap { max-width: 1180px; margin: 0 auto; padding-inline: max(5vw, 18px); }
@@ -47,11 +44,11 @@ footer.site { border-top: 1px solid var(--color-line); background: #fff; }
 .btns { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
 .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 10px; font-weight: 600; text-decoration: none; background: var(--color-lime); color: var(--color-ink); }
 .btn:hover { background: var(--color-lime-hover); }
-.btn.ghost { background: #fff; border: 2px solid var(--color-ink); }
+.btn.ghost { background: #fff; border: 1px solid var(--color-ink); }
 .btn.ghost:hover { background: var(--color-paper); }
 .steps { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 18px; counter-reset: s; }
 .steps li { background: #fff; border-radius: 14px; padding: 22px; counter-increment: s; }
-.steps li::before { content: counter(s); display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: var(--color-lime); font: 700 17px var(--font-display); margin-bottom: 12px; }
+.steps li::before { content: counter(s); display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: var(--color-lime); font: 600 16px var(--font-sans); margin-bottom: 12px; }
 .steps p { margin: 0; color: var(--color-mute); font-size: 16px; }
 
 /* Long text */
