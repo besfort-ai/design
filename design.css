@@ -7,11 +7,11 @@
 :root { color-scheme: light; }
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-padding-top: 16px; -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: #fff; color: var(--color-ink); font: 17px/1.6 var(--font-sans); overflow-x: clip; }
+body { margin: 0; background: #fff; color: var(--color-ink); font: 1.0625rem/1.6 var(--font-sans); overflow-x: clip; }
 h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.1; margin: 0 0 .5em; letter-spacing: -.03em; text-wrap: balance; }
-h1 { font-size: clamp(34px, 5.2vw, 58px); line-height: 1.02; letter-spacing: -.04em; }
-h2 { font-size: clamp(26px, 3.2vw, 38px); }
-h3 { font-size: 20px; line-height: 1.25; letter-spacing: -.015em; }
+h1 { font-size: clamp(2.125rem, 5.2vw, 3.625rem); line-height: 1.02; letter-spacing: -.04em; }
+h2 { font-size: clamp(1.625rem, 3.2vw, 2.375rem); }
+h3 { font-size: 1.25rem; line-height: 1.25; letter-spacing: -.015em; }
 p, li { max-width: 68ch; }
 p { margin: 0 0 1em; text-wrap: pretty; }
 dt { text-wrap: balance; }
@@ -31,16 +31,16 @@ a:hover { text-decoration-color: var(--color-ink); }
 /* Header and footer */
 header.site { border-top: 6px solid var(--color-lime); border-bottom: 1px solid var(--color-line); background: #fff; }
 .bar { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; padding-block: 16px; }
-nav { display: flex; gap: 22px; flex-wrap: wrap; font-size: 16px; }
+nav { display: flex; gap: 22px; flex-wrap: wrap; font-size: 1rem; }
 nav a { text-decoration: none; font-weight: 500; }
 nav a:hover { text-decoration: underline; text-decoration-color: var(--color-lime-line); }
 footer.site { border-top: 1px solid var(--color-line); background: #fff; }
-.foot { display: flex; gap: 22px; flex-wrap: wrap; padding-block: 24px; font-size: 15px; color: var(--color-mute); }
+.foot { display: flex; gap: 22px; flex-wrap: wrap; padding-block: 24px; font-size: 0.9375rem; color: var(--color-mute); }
 .foot span { margin-right: auto; }
 
 /* Components */
-.status { display: inline-block; background: var(--color-lime); font-weight: 600; font-size: 15px; border-radius: 999px; padding: 4px 14px; margin-bottom: 18px; }
-.lede { font-size: clamp(18px, 1.6vw, 20px); color: #2b2b28; }
+.status { display: inline-block; background: var(--color-lime); font-weight: 600; font-size: 0.9375rem; border-radius: 999px; padding: 4px 14px; margin-bottom: 18px; }
+.lede { font-size: clamp(1.125rem, 1.6vw, 1.25rem); color: #2b2b28; }
 .btns { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
 .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 10px; font-weight: 600; text-decoration: none; background: var(--color-lime); color: var(--color-ink); }
 .btn:hover { background: var(--color-lime-hover); }
@@ -48,15 +48,15 @@ footer.site { border-top: 1px solid var(--color-line); background: #fff; }
 .btn.ghost:hover { background: var(--color-paper); }
 .steps { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 18px; counter-reset: s; }
 .steps li { background: #fff; border-radius: 14px; padding: 22px; counter-increment: s; }
-.steps li::before { content: counter(s); display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: var(--color-lime); font: 600 16px var(--font-sans); margin-bottom: 12px; }
-.steps p { margin: 0; color: var(--color-mute); font-size: 16px; }
+.steps li::before { content: counter(s); display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: var(--color-lime); font: 600 1rem var(--font-sans); margin-bottom: 12px; }
+.steps p { margin: 0; color: var(--color-mute); font-size: 1rem; }
 
 /* Long text */
 .doc { max-width: 760px; }
-.doc h1 { font-size: clamp(32px, 4.4vw, 48px); }
-.doc h2 { font-size: 24px; margin-top: 1.8em; }
+.doc h1 { font-size: clamp(2rem, 4.4vw, 3rem); }
+.doc h2 { font-size: 1.5rem; margin-top: 1.8em; }
 .doc ul { padding-left: 22px; }
 .doc li { margin-bottom: .5em; }
-.meta { color: var(--color-mute); font-size: 15px; }
+.meta { color: var(--color-mute); font-size: 0.9375rem; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
