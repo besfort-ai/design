@@ -1,6 +1,6 @@
 # Design
 
-**The look of Besfort, in two CSS files.** No build step and no script. Light theme only.
+**The look of Besfort, in two CSS files.** No build step and no script. Light theme only in these files (`besfort.ai` and `besfort.ai/links` also support a dark theme).
 
 ![Eight colors with their names and values, headings in Inter Display, a status label and two buttons](preview.png)
 
